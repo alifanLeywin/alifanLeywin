@@ -1,7 +1,4 @@
 
-<div align="center">
-  <img src="./img/Banner.png" alt="banner photo" width="100%" />
-</div>
 
 <h1 align="center">yo, i'm <a href="https://alifanleywin.vercel.app">alifanO_x</a>!</h1>
 <h3 align="center">welcome to my profile</h3>
