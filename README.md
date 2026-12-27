@@ -1,6 +1,6 @@
 
 
-<h1 align="center">yo, i'm <a href="https://alifanleywin.vercel.app">alifanO_x</a>!</h1>
+<h1 align="center">yo, i'm <a href="https://alifanleywin.vercel.app">alifanO_x</a></h1>
 <h3 align="center">welcome to my profile</h3>
 
 <p align="center">i'm a frontend dev learning my way into game dev～☾</p>
